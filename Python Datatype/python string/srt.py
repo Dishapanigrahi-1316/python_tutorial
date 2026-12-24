@@ -82,9 +82,40 @@ print(type(name))
 # Python str methods:-
 # ------------------------
 # The capitalize() method is used to convert the first character of a string into uppercase and all remaining characters into lowercase.
+T='noble computer academy'
+print(T.capitalize())
+p='NOBLE COMPUTER ACADEMY'
+print(p.capitalize())
+
+
+
 
 # The title() method is a string method used to convert the first character of each word into uppercase and the remaining characters into lowercase.
+
+
+
+
+
+
 # The upper() method is a string method used to convert all characters of a string into uppercase.
+
+
+
+
+
+
+
 # The lower() method is a string method used to convert all characters of a string into lowercase.
+
+
+
+
+
+
+
+
+
+
+
 # The swapcase() method is a string method used to convert uppercase characters into lowercase and lowercase characters into uppercase.
 # swapcase() changes the case of letters in both directions. Digits, spaces and symbols remain unchanged.
